@@ -5,7 +5,7 @@
 
 <br>
 
-### Welcome to Lactobacillus-Ambatus Team
+### Welcome to Rentverse Ecosystem by LA team
 We are a dynamic team specializing in modern property rental technology solutions. Our comprehensive RentVerse platform revolutionizes the property rental industry through cutting-edge web technologies, AI-powered services, and user-centric design.
 
 Our expertise spans full-stack web development, machine learning, and cloud computing, all focused on creating the ultimate property rental ecosystem that connects property owners with tenants seamlessly.
