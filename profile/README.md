@@ -42,6 +42,7 @@ Our expertise spans full-stack web development, machine learning, and cloud comp
         <a href="https://github.com/Jekoyu"><img src="https://img.shields.io/badge/github-121013?style=for-the-badge&logo=github&logoColor=white"></a>
       </td>
     </tr>
+    
   </table>
 </div>
 
