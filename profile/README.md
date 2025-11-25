@@ -45,7 +45,7 @@ Our expertise spans full-stack web development, machine learning, and cloud comp
   </table>
 </div>
 
-<img src="/assets/cover.png">
+<img src="/assets/new-cover.png">
 
 ## 🏠 RentVerse Frontend - Modern Property Rental Platform
 *A comprehensive rental property platform that connects property owners with tenants*
